@@ -1,0 +1,10 @@
+The following is a Base64-encoded, encrypted binary containing trade information:
+
+A37jaIVXGnwsVf2o104BM0JUPXB6pM+QnBj10W8v1nRlMbM+sHJhaydnnzR/NyPua9Qm4jPmhUeHlfEJrOasSiX3L+kD7p5FbXz3AX/ccYl1gYbM8ffXu/UGhl0VbsYNdh2s8+fazFis5+9Nu968qAJD+5rLedCYOaeh2K5DhHJaY5koQXrYFIJpCVUnwgPZc2Yt64XJcNGtSdfCgCUNnjZt7+saclLpPi8UyA4LZTT9cEJvBceHLEyXj3vN61trFjXOHHuUrMOMcIVB6uCqh9VhbQqnCXeBroe6fF+wSqvBeohvu3LnRlU7C/OTiUbS0jUVeCjmBXHOxJ5kOkcgBCWYopcCsbFgNUU/l3fi4HfZdGmiwaNWiqzLiXCH7H8=
+
+Time (UTC): 2026-12-31T18:10:55.435077880Z
+
+For decryption keys and instructions, please visit our website:
+https://www.tradecenters.xyz/en/analytics
+
+© 2026 TradeCenters. All rights reserved.
